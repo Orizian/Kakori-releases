@@ -32,10 +32,11 @@ screen, choose More info, then Run anyway.
 | Kakori Disk | What's filling a drive: every folder sized, sorted and drawn as a map. |
 | Kakori Paint | A layered picture editor: brushes, selections, text, adjustments and filters. |
 | Kakori Sprite | Pixel art and sprite animation, with layers, frames, onion skin and GIF export. |
-| Kakori View | A fast picture viewer with a filmstrip, rotate, convert and batch resize. |
+| Kakori Media | A fast picture viewer and video player with a filmstrip, rotate, convert and batch resize. |
 | Kakori Capture | Screenshots with arrows, text, blur and numbered steps, and GIF screen recording. |
 | Kakori Text | A tabbed text editor with find and replace, line tools, encodings and version history. |
 | Kakori Audio | A waveform editor: trim, cut, fade, normalise, record and convert. |
+| Kakori Memory Map | What's in your RAM and which programs use it, live, with a safe quick clean-up. |
 
 ## Privacy
 
