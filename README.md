@@ -43,8 +43,9 @@ screen, choose More info, then Run anyway.
 - Kakori collects nothing: no account, no tracking, no usage statistics.
 - **The apps** go online only to check for updates, and only if you say yes when one first asks. Then, once a day for
   every Kakori program on the PC together, they fetch one small file (`updates.txt`) from this repository's newest
-  release. No version number, ID or cookie is sent; GitHub sees your IP address, as any website would. The switch is
-  in each app's Help > About > Internet.
+  release. No version number, ID or cookie is sent; GitHub sees your IP address, as any website would. When you click
+  Update, the app also downloads that release's Kakori Setup, the same way. The switch is in each app's Help > About >
+  Internet.
 - **The dashboard** goes online for the features that need it: a ping to 1.1.1.1 for the latency figure, the weather
   once you pick a place, Spotify once you connect it, web searches you choose, and winget when you install a program
   from its Studio tab.
@@ -52,11 +53,15 @@ screen, choose More info, then Run anyway.
 
 ## Updates
 
-- Every release carries `updates.txt`: the newest version of each program, with the SHA-256 of each download.
+- Every release carries `updates.txt`: the newest version of each program, with the SHA-256 of each download and of
+  `Kakori-Setup.exe`.
 - It is signed (ECDSA P-256). Every program carries Kakori's public keys and refuses a file that isn't signed by one
   of them, was changed after signing, or is older than one it has already seen.
-- When a newer version is out, a quiet line appears at the top of the program, with Download, Later (quiet for 3
+- When a newer version is out, a quiet line appears at the top of the program, with Update, Later (quiet for 3
   days) and Skip this version. There are no pop-ups, and nothing is downloaded or installed by itself.
+- **Update** (from 2026.12.9) downloads Kakori Setup from that release, checks its size and SHA-256 against the signed
+  `updates.txt`, and opens it. Setup shows which apps it will update and asks before closing any; nothing changes until
+  you click Update there. Older versions offer Download, which opens the release page.
 - The keys programs trust:
 
   - `be77aeb9`: main key, made 2026-12-17
