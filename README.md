@@ -8,7 +8,7 @@ and nothing about you collected.
 **[Download Kakori Setup](https://github.com/Orizian/Kakori-releases/releases/latest/download/Kakori-Setup.exe)** (the newest
 release), open it, and choose:
 
-- **Everything**: the dashboard and all seven apps
+- **Everything**: the dashboard and every app
 - **Dashboard only**
 - **Apps only**
 - **Let me choose**: any mix of programs
@@ -16,7 +16,10 @@ release), open it, and choose:
 Setup installs into your own user folder, so it needs no administrator rights. It adds Start menu entries (and, if you
 like, a Desktop shortcut and starting the dashboard with Windows), and puts Kakori in Settings > Apps > Installed apps.
 From there, Modify adds or removes programs and Uninstall removes exactly what Setup put there. Your settings stay
-unless you tick "Also delete my settings and data". To update, run the newest Kakori Setup: it changes what you have.
+unless you tick "Also delete my settings and data".
+
+To update, open any Kakori Setup from 2026.12.13 on, however old: it looks for the newest release and installs that one.
+Offline, it installs the release it carries. In an app from 2026.12.13 on, Update does the same.
 
 Rather not use an installer? Every program is also a zip of its own on the
 **[Releases](https://github.com/Orizian/Kakori-releases/releases/latest)** page, and the "everything" zip has the dashboard with
@@ -32,11 +35,12 @@ screen, choose More info, then Run anyway.
 | Kakori Disk | What's filling a drive: every folder sized, sorted and drawn as a map. |
 | Kakori Paint | A layered picture editor: brushes, selections, text, adjustments and filters. |
 | Kakori Sprite | Pixel art and sprite animation, with layers, frames, onion skin and GIF export. |
-| Kakori Media | A fast picture viewer and video player with a filmstrip, rotate, convert and batch resize. |
-| Kakori Capture | Screenshots with arrows, text, blur and numbered steps, and GIF screen recording. |
+| Kakori Media | Pictures, videos and music: a fast viewer, a player with subtitles, quick edits, convert and batch resize. |
+| Kakori Capture | Screenshots with arrows, text, blur and numbered steps, and GIF and MP4 recording, in the right colours on HDR screens too. |
 | Kakori Text | A tabbed text editor with find and replace, line tools, encodings and version history. |
 | Kakori Audio | A waveform editor: trim, cut, fade, normalise, record and convert. |
 | Kakori Memory Map | What's in your RAM and which programs use it, live, with a safe quick clean-up. |
+| Kakori Clock | Timers, a stopwatch, alarms that ring even with it closed (when installed with Kakori Setup) and can wake your PC while it is open, world time and focus sessions. |
 
 ## Privacy
 
@@ -46,9 +50,12 @@ screen, choose More info, then Run anyway.
   release. No version number, ID or cookie is sent; GitHub sees your IP address, as any website would. When you click
   Update, the app also downloads that release's Kakori Setup, the same way. The switch is in each app's Help > About >
   Internet.
-- **The dashboard** goes online for the features that need it: a ping to 1.1.1.1 for the latency figure, the weather
-  once you pick a place, Spotify once you connect it, web searches you choose, and winget when you install a program
-  from its Studio tab.
+- **The dashboard** goes online for the features that need it: the weather once you pick a place, Spotify once you
+  connect it, web searches you choose, winget when you install a program from its Apps page, and a ping to 1.1.1.1
+  every 5 seconds while Home shows the PING row (off on a new Home; an update keeps it on if your Home already showed it).
+- **Kakori Setup** (from 2026.12.13) looks for a newer release when you open it to install or update. It fetches the same
+  `updates.txt`, and that release's Kakori Setup if it is newer, sending no version number, ID or cookie. Start it with
+  `--offline` to turn that off.
 - Folders you hide in Kakori are never listed, scanned or opened, and are taken out of problem reports.
 
 ## Updates
@@ -59,7 +66,7 @@ screen, choose More info, then Run anyway.
   of them, was changed after signing, or is older than one it has already seen.
 - When a newer version is out, a quiet line appears at the top of the program, with Update, Later (quiet for 3
   days) and Skip this version. There are no pop-ups, and nothing is downloaded or installed by itself.
-- **Update** (from 2026.12.9) downloads Kakori Setup from that release, checks its size and SHA-256 against the signed
+- **Update** (from 2026.12.13) downloads Kakori Setup from that release, checks its size and SHA-256 against the signed
   `updates.txt`, and opens it. Setup shows which apps it will update and asks before closing any; nothing changes until
   you click Update there. Older versions offer Download, which opens the release page.
 - The keys programs trust:
